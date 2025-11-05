@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+nltk
+langchain
+langchain-openai
+langchain-community
+faiss-cpu
+sentence-transformers
+tensorflow
+tf-keras

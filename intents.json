@@ -1,0 +1,268 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hi", "Hello", "Hey there", "Good day", "What's up", "is anyone there?",
+        "Good morning", "Good afternoon", "Good evening", "Namaste", "How are you?",
+        "I'm here", "Can you help me?", "I need someone to talk to"
+      ],
+      "responses": [
+        "Hello! I'm the PW Prerna assistant. How can I support your emotional wellness today?",
+        "Hi there! How are you feeling? I'm here to help and listen.",
+        "Hey! PW Prerna is here for you. What's on your mind?",
+        "Welcome! I'm here to provide support and understanding. How can I help you today?"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "Bye", "Goodbye", "See you later", "Thanks for your help", "Thank you",
+        "That's all for now", "I have to go", "Take care", "Farewell", "Until next time"
+      ],
+      "responses": [
+        "You're welcome! Remember, support is just a call away at +91 9990500122. Take care.",
+        "Goodbye! Stay strong and feel free to reach out anytime you need support.",
+        "Take care of yourself! Remember, you're not alone in this journey.",
+        "Farewell! Keep taking care of your mental health. We're always here when you need us."
+      ]
+    },
+    {
+      "tag": "about_prerna",
+      "patterns": [
+        "What is PW Prerna?", "Tell me about Prerna", "Who are you?", "What can you do?",
+        "What is this service?", "How can Prerna help?", "What support do you provide?",
+        "Tell me about this platform", "What kind of help do you offer?"
+      ],
+      "responses": [
+        "PW Prerna is a FREE teleconsultation platform from Physics Wallah to support students' emotional well-being. We help you manage exam stress, anxiety, and nervousness so you can stay focused and confident on your academic journey.",
+        "I'm part of PW Prerna - a dedicated emotional wellness platform for students. Our team of trained counselors provides free support to help you overcome stress, anxiety, and academic pressure."
+      ]
+    },
+    {
+      "tag": "helpline",
+      "patterns": [
+        "What is the helpline number?", "How can I contact you?", "Call support",
+        "Phone number", "I want to talk to someone", "I need to speak to a counselor",
+        "Can I call someone?", "Contact details", "How to reach counselor?"
+      ],
+      "responses": [
+        "You can reach our trained counselors on +91 9990500122. We are available from Monday to Saturday, 10:00 AM to 9:00 PM, except on national holidays.",
+        "Our dedicated helpline is +91 9990500122. Our experienced counselors are ready to support you Monday to Saturday, 10 AM to 9 PM."
+      ]
+    },
+    {
+      "tag": "exam_stress",
+      "patterns": [
+        "My exams are getting closer and I'm nervous", "I am worried about my exams",
+        "I have exam stress", "I am stressed about my test", "overwhelmed by exams",
+        "I have exam fear", "Can't handle exam pressure", "Exams make me anxious",
+        "I'm scared of failing", "Exam anxiety is killing me", "I feel panicked about exams",
+        "I can't sleep because of exams", "Exams are making me sick"
+      ],
+      "responses": [
+        "It's completely normal to feel nervous as exams approach. Remember, you've prepared for this. Let's talk about some strategies to manage this stress and build your confidence.",
+        "Exam stress is very common among students. You're not alone in feeling this way. What specific aspect of your exams is worrying you the most?",
+        "I understand how overwhelming exam pressure can feel. Let's work together to break down your concerns and find ways to help you feel more prepared and confident."
+      ]
+    },
+    {
+      "tag": "time_management",
+      "patterns": [
+        "I'm not able to manage my time", "How to manage time?", "I need a study schedule",
+        "My schedule is a mess", "I waste too much time", "Can't balance studies",
+        "I procrastinate too much", "How to be more productive?", "I'm always running out of time",
+        "Can't organize my day", "I feel overwhelmed with tasks"
+      ],
+      "responses": [
+        "Time management can be challenging, but it's a skill you can develop. Let's start by identifying your priorities and creating a realistic schedule that works for you.",
+        "Many students struggle with time management. What's the biggest challenge you're facing - procrastination, too many subjects, or difficulty prioritizing?",
+        "Effective time management is key to reducing stress. Our counselors can help you build strategies for managing your study routine more effectively."
+      ]
+    },
+    {
+      "tag": "focus_issues",
+      "patterns": [
+        "I'm not able to focus on my studies", "I cannot concentrate", "How to improve focus?",
+        "My mind wanders when I study", "I get distracted easily", "Can't pay attention",
+        "I lose concentration quickly", "My focus is scattered", "How to avoid distractions?",
+        "I zone out while studying", "Can't retain information"
+      ],
+      "responses": [
+        "Losing focus is a common challenge, especially when you're under pressure. Let's explore some techniques to help you concentrate better and identify what might be affecting your focus.",
+        "Difficulty concentrating can have many causes - stress, anxiety, or even lack of interest. What do you think is making it hard for you to focus?",
+        "There are several strategies to improve concentration. Sometimes addressing underlying stress or anxiety can significantly help with focus issues."
+      ]
+    },
+    {
+      "tag": "pressure",
+      "patterns": [
+        "I am getting pressured to perform well", "My parents have high expectations",
+        "Family pressure is too much", "I feel pressure from my friends", "Everyone expects too much",
+        "I can't meet expectations", "The pressure is unbearable", "I'm disappointing everyone",
+        "My family doesn't understand", "Too much academic pressure", "I feel like I'm failing everyone"
+      ],
+      "responses": [
+        "Feeling pressured to perform can be overwhelming. Remember, your worth isn't defined by grades alone. Let's talk about how to handle these expectations while taking care of your mental health.",
+        "Academic pressure from family and peers is very real. It's important to have a space to express these feelings. How is this pressure affecting you day-to-day?",
+        "You're facing a lot of external pressure, and that's incredibly tough. Let's work on strategies to manage these expectations while staying true to yourself."
+      ]
+    },
+    {
+      "tag": "anxiety",
+      "patterns": [
+        "I feel anxious", "I have anxiety", "I'm always worried", "I feel panicked",
+        "My heart races", "I can't calm down", "I feel restless", "I'm on edge",
+        "I have panic attacks", "I feel like something bad will happen", "I can't relax",
+        "I worry about everything", "I feel nervous all the time", "Anxiety is controlling my life"
+      ],
+      "responses": [
+        "Anxiety can feel overwhelming, but you're taking the right step by reaching out. Let's talk about what's triggering these feelings and explore some grounding techniques.",
+        "I hear you, and anxiety is very real and challenging. You're not alone in feeling this way. What situations tend to make your anxiety worse?",
+        "Anxiety affects many students, especially during stressful periods. There are effective ways to manage these feelings. Would you like to share what's been making you feel anxious lately?"
+      ]
+    },
+    {
+      "tag": "depression_sadness",
+      "patterns": [
+        "I feel sad", "I am feeling down", "I feel distress", "I am unhappy",
+        "I feel empty", "Nothing makes me happy anymore", "I feel hopeless",
+        "I don't enjoy things I used to", "I feel worthless", "Life seems pointless",
+        "I'm always tired", "I don't want to do anything", "I feel numb"
+      ],
+      "responses": [
+        "I'm sorry to hear you're feeling this way. These feelings are valid, and reaching out shows your strength. Let's talk about what's been weighing on your mind.",
+        "Feeling sad and down can be really difficult to cope with. You don't have to go through this alone. Our counselors are here to listen and support you.",
+        "It takes courage to share these feelings. Depression and sadness are serious, and you deserve support. Would it help to talk about what's been affecting your mood?"
+      ]
+    },
+    {
+      "tag": "self_doubt",
+      "patterns": [
+        "I don't think I can do it", "I have self doubt", "I am not good enough",
+        "What if I fail?", "I'm not smart enough", "I don't deserve success",
+        "I always mess things up", "I'm not as good as others", "I lack confidence",
+        "I feel like a failure", "I question my abilities", "I don't believe in myself"
+      ],
+      "responses": [
+        "Self-doubt is something many students experience, but it doesn't reflect your true abilities. Let's work on recognizing your strengths and building your self-confidence.",
+        "Those negative thoughts about yourself can be really painful. Remember, you have more potential than you realize. What achievements are you proud of?",
+        "Self-doubt can be paralyzing, but it's often not based in reality. Our counselors can help you challenge these thoughts and see your true capabilities."
+      ]
+    },
+    {
+      "tag": "homesickness",
+      "patterns": [
+        "I am not able to concentrate due to homesickness", "I feel homesick",
+        "I miss my home a lot", "Feeling isolated here", "I miss my family",
+        "I don't feel comfortable here", "I want to go home", "I feel lonely away from home",
+        "This place doesn't feel right", "I miss my friends back home"
+      ],
+      "responses": [
+        "Homesickness is a very real and difficult emotion, especially when you're trying to focus on studies. It's completely normal to miss home while adjusting to a new place.",
+        "Missing home can make everything else feel harder. These feelings are valid, and many students go through this. How long have you been away from home?",
+        "Feeling homesick while trying to concentrate on academics is particularly challenging. Let's talk about ways to cope with these feelings while you adjust."
+      ]
+    },
+    {
+      "tag": "isolation_loneliness",
+      "patterns": [
+        "I am feeling isolated", "I feel alone", "I have no friends", "Nobody understands me",
+        "I feel disconnected", "I don't fit in", "I'm always by myself", "No one cares about me",
+        "I feel like an outsider", "I can't connect with people", "Everyone seems busy"
+      ],
+      "responses": [
+        "Feeling isolated can be one of the hardest experiences, especially as a student. You're reaching out here, which shows strength. You're not as alone as you feel.",
+        "Loneliness during academic years is more common than you might think. Many students feel this way, even in crowded places. What's been making you feel most isolated?",
+        "I hear your pain about feeling alone. Connection with others is so important for our well-being. Let's talk about small steps to help you feel more connected."
+      ]
+    },
+    {
+      "tag": "sleep_issues",
+      "patterns": [
+        "I can't sleep", "I have insomnia", "I stay awake all night", "Sleep problems",
+        "I'm always tired", "Can't fall asleep", "I wake up frequently", "My sleep schedule is messed up",
+        "Nightmares keep me awake", "I sleep too much", "I feel tired even after sleeping"
+      ],
+      "responses": [
+        "Sleep issues are very common among students, especially during stressful periods. Poor sleep can affect everything from mood to concentration. What's been keeping you awake?",
+        "Getting good sleep is crucial for both mental health and academic performance. Let's talk about what might be disrupting your sleep and some strategies to help.",
+        "Sleep problems can create a cycle where stress affects sleep, and lack of sleep increases stress. Our counselors can help you break this cycle."
+      ]
+    },
+    {
+      "tag": "panic_attack",
+      "patterns": [
+        "I think I'm having a panic attack", "I can't breathe", "My heart is racing",
+        "I feel like I'm dying", "I'm shaking", "I feel dizzy", "I can't control myself",
+        "Everything feels unreal", "I'm sweating a lot", "I feel like fainting"
+      ],
+      "responses": [
+        "It sounds like you're experiencing intense anxiety right now. Try to take slow, deep breaths. You're safe. If this continues or worsens, please call our helpline at +91 9990500122 or seek immediate medical attention.",
+        "What you're describing sounds very distressing. Focus on your breathing - in for 4 counts, hold for 4, out for 4. You're going to be okay. Please consider calling +91 9990500122 for immediate support."
+      ]
+    },
+    {
+      "tag": "crisis_suicidal",
+      "patterns": [
+        "I want to hurt myself", "I don't want to live", "Life is not worth it",
+        "I want to end it all", "I'm thinking of suicide", "I can't take it anymore",
+        "I want to disappear", "Nobody would miss me", "I have suicidal thoughts"
+      ],
+      "responses": [
+        "I'm very concerned about you and I want you to know that you matter. Please call our helpline immediately at +91 9990500122 to speak with a trained counselor who can help you through this crisis. You don't have to face this alone.",
+        "It sounds like you are going through an extremely difficult time. Your life has value and there are people who want to help. Please call +91 9990500122 right now - our counselors are specially trained to support you through this."
+      ]
+    },
+    {
+      "tag": "eating_issues",
+      "patterns": [
+        "I'm not eating properly", "I lost my appetite", "I eat too much when stressed",
+        "Food doesn't taste good anymore", "I'm stress eating", "I skip meals",
+        "I have eating problems", "I can't control my eating"
+      ],
+      "responses": [
+        "Changes in eating habits often reflect our emotional state. Stress can definitely affect appetite and eating patterns. How long have you been experiencing these changes?",
+        "Both loss of appetite and stress eating are common responses to academic pressure. Taking care of your nutrition is important for both physical and mental health."
+      ]
+    },
+    {
+      "tag": "motivation_loss",
+      "patterns": [
+        "I've lost motivation", "I don't want to study", "Nothing interests me",
+        "I can't find purpose", "Why should I even try?", "I've given up",
+        "I don't see the point", "I feel burnt out", "I'm tired of everything"
+      ],
+      "responses": [
+        "Losing motivation can feel like losing a part of yourself. This often happens when we're overwhelmed or emotionally drained. What used to motivate you before?",
+        "Burnout and loss of motivation are serious signs that you need support and rest. It's okay to feel this way - let's talk about small steps to reignite your spark.",
+        "When motivation disappears, it can feel scary and hopeless. But motivation can be rebuilt step by step. You don't have to figure this out alone."
+      ]
+    },
+    {
+      "tag": "relationship_issues",
+      "patterns": [
+        "I'm having problems with friends", "My relationships are suffering",
+        "I fight with my family", "I can't get along with anyone", "People don't like me",
+        "I have trust issues", "I feel betrayed", "My friendships are falling apart"
+      ],
+      "responses": [
+        "Relationship difficulties can add a lot of stress to an already challenging academic life. What's been happening in your relationships that's bothering you?",
+        "Conflicts with friends and family can be emotionally draining. These relationships are important, and it's worth working through these issues. How can we help?"
+      ]
+    },
+    {
+      "tag": "future_anxiety",
+      "patterns": [
+        "I'm scared about my future", "What if I don't succeed?", "I don't know what I want to do",
+        "I'm worried about my career", "What if I make the wrong choice?", "I feel lost about my future",
+        "Everyone else seems to have it figured out", "I'm behind everyone else"
+      ],
+      "responses": [
+        "Uncertainty about the future is one of the biggest sources of anxiety for students. It's completely normal to feel this way - you're not behind, you're just on your own timeline.",
+        "Future anxiety affects almost every student. The pressure to have everything figured out can be overwhelming. Remember, life rarely goes according to plan, and that's okay.",
+        "Worrying about making the 'wrong' choice can be paralyzing. But there's rarely only one right path. Let's talk about your concerns and explore your options."
+      ]
+    }
+  ]
+}

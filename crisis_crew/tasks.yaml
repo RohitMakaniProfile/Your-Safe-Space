@@ -1,0 +1,17 @@
+crisis_alert_task:
+  description: >
+    You have received a high-priority crisis alert from the chatbot.
+    The user's message is: "{crisis_message}".
+    The session ID is: "{session_id}".
+    A preliminary emotion of '{emotion}' was detected in the user's message.
+
+    Your task is to use the 'send_crisis_alert_email' tool to immediately
+    send an alert. The subject of the email must be:
+    "CRITICAL ALERT: Student in Distress ({emotion}) - Session {session_id}"
+
+    The body of the email must be a clear and concise summary of the situation,
+    including the user's message, the session ID, and the detected emotion.
+  expected_output: >
+    A confirmation string indicating that the alert email has been successfully sent.
+    For example: "Success: Crisis alert email was sent to recipient@example.com."
+
